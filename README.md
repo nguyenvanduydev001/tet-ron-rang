@@ -8,7 +8,7 @@
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
-<img src="https://postimg.cc/CRJKg0BF" alt="Màn hình Tết Rộn Ràng" width="300">
+<img src="https://i.postimg.cc/nLf9qcnQ/Screenshot-20270101-175657-Tt-Rn-Rng.jpg" alt="Màn hình Tết Rộn Ràng" width="300">
 
 </div>
 
