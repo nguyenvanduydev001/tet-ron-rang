@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Tết Rộn Ràng</string>
+
+    <!-- Actions & Top Bar -->
+    <string name="eve_preview_start">Xem thử Giao thừa</string>
+    <string name="eve_preview_stop">Về đếm ngược</string>
+    <string name="settings_title">Cài đặt</string>
+    <string name="effects_label">Hiệu ứng</string>
+    <string name="effects_on">Đang bật</string>
+    <string name="effects_off">Đã tắt</string>
+    <string name="tap_fireworks_hint">Chạm màn hình để bắn pháo hoa</string>
+
+    <!-- Countdown Units -->
+    <string name="unit_days">Ngày</string>
+    <string name="unit_hours">Giờ</string>
+    <string name="unit_minutes">Phút</string>
+    <string name="unit_seconds">Giây</string>
+
+    <!-- Main Tet Title & Dates -->
+    <string name="tet_title_format">Tết %1$s %2$d</string>
+    <string name="tet_date_subtitle">Mùng 1 Tết • %1$s</string>
+
+    <!-- Zodiac Years -->
+    <string name="can_chi_2027">Đinh Mùi</string>
+    <string name="zodiac_2027">Năm con Dê</string>
+    <string name="zodiac_short_2027">Dê</string>
+    <string name="zodiac_wish_2027">An khang thịnh vượng • Vạn sự như ý</string>
+    <string name="tet_date_display_2027">Thứ Bảy, 06/02/2027</string>
+
+    <string name="can_chi_2028">Mậu Thân</string>
+    <string name="zodiac_2028">Năm con Khỉ</string>
+    <string name="zodiac_short_2028">Khỉ</string>
+    <string name="zodiac_wish_2028">Tấn tài tấn lộc • Trí tuệ hanh thông</string>
+    <string name="tet_date_display_2028">Thứ Tư, 26/01/2028</string>
+
+    <string name="can_chi_2029">Kỷ Dậu</string>
+    <string name="zodiac_2029">Năm con Gà</string>
+    <string name="zodiac_short_2029">Gà</string>
+    <string name="zodiac_wish_2029">Phú quý sung túc • Gia đạo bình an</string>
+    <string name="tet_date_display_2029">Thứ Ba, 13/02/2029</string>
+
+    <string name="can_chi_2030">Canh Tuất</string>
+    <string name="zodiac_2030">Năm con Chó</string>
+    <string name="zodiac_short_2030">Chó</string>
+    <string name="zodiac_wish_2030">Bình an bền vững • Phúc lộc đong đầy</string>
+    <string name="tet_date_display_2030">Chủ Nhật, 03/02/2030</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_zodiac_section">Chọn năm &amp; con giáp</string>
+    <string name="settings_effects_section">Hiệu ứng lễ hội</string>
+    <string name="settings_effects_desc">Hoa rơi, đèn lồng đung đưa và pháo hoa khi chạm màn hình</string>
+    <string name="settings_blossom_style">Loại hoa rơi</string>
+    <string name="blossom_peach">Hoa đào</string>
+    <string name="blossom_apricot">Hoa mai</string>
+    <string name="blossom_both">Cả hai</string>
+    <string name="settings_eve_section">Xem thử Giao thừa</string>
+    <string name="settings_eve_desc">Hiển thị lời chúc và pháo hoa tự động</string>
+    <string name="year_chip_format">%1$d • %2$s</string>
+    <string name="back_to_next_tet">Về Tết tiếp theo</string>
+    <string name="settings_timezone_info">Múi giờ Việt Nam (Asia/Ho_Chi_Minh, GMT+7)</string>
+    <string name="settings_auto_switch_info">Tự động chuyển sang Tết %1$d (%2$s) sau khi hết Mùng 3</string>
+    <string name="settings_close">Xong</string>
+
+    <!-- New Year's Eve Celebration -->
+    <string name="happy_new_year">Chúc Mừng Năm Mới</string>
+    <string name="happy_new_year_sub">Xuân %1$s %2$d đã gõ cửa!</string>
+    <string name="holiday_day_format">Mùng %1$d Tết %2$s</string>
+
+    <!-- Accessibility -->
+    <string name="cd_zodiac_emblem">Linh vật %1$s năm %2$d</string>
+    <string name="cd_flip_digit">%1$s: %2$s</string>
+    <string name="cd_toggle_eve_preview">Chuyển đổi chế độ xem thử Giao thừa</string>
+    <string name="cd_toggle_effects">Bật hoặc tắt hiệu ứng lễ hội</string>
+    <string name="cd_open_settings">Mở cài đặt</string>
+    <string name="cd_select_tet_year">Chọn năm Tết %1$d %2$s</string>
+    <string name="cd_reset_next_tet">Quay về Tết sắp tới</string>
+    <string name="cd_blossom_style">Chọn loại hoa rơi %1$s</string>
+</resources>

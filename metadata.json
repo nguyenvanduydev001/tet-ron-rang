@@ -1,0 +1,6 @@
+{
+  "name": "Tết Rộn Ràng",
+  "description": "Đếm ngược Tết Nguyên Đán với giao diện đỏ vàng, linh vật Dê dễ thương, hoa đào hoa mai rơi, đèn lồng đung đưa và pháo hoa tương tác.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
